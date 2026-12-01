@@ -2,7 +2,7 @@
 
 ## Qué es
 
-Micro app **Chef personal**: subes una foto de ingredientes y propone una receta. Hoy es un mock (datos de `src/constants/chefMock.ts`, sin backend ni IA). Vive en su propio repo y se despliega en un subdominio del portfolio de Ilemar.
+Micro app **Chef personal**: subes una foto de ingredientes y propone una receta. Consume `POST /api/v1/chef/chat` (`VITE_API_URL`, cliente en `src/services/`). Vive en su propio repo y se despliega en un subdominio del portfolio de Ilemar.
 
 ## Stack
 
