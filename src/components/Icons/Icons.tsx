@@ -17,6 +17,16 @@ const Svg = ({
   </svg>
 );
 
+export const MenuIcon = () => (
+  <Svg strokeWidth={3}>
+    <path d="M3 6h18M3 12h18M3 18h18" />
+  </Svg>
+);
+export const CloseIcon = () => (
+  <Svg strokeWidth={3}>
+    <path d="M5 5l14 14M19 5L5 19" />
+  </Svg>
+);
 export const SunIcon = () => (
   <Svg>
     <circle cx="12" cy="12" r="4.5" />

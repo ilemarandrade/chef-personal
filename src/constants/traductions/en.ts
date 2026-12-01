@@ -5,11 +5,8 @@ const en = {
     light: "Light",
     dark: "Dark",
     system: "System",
-  },
-  app: {
-    eyebrow: "AI agent · Vision + LLM",
-    how_title: "How it works",
-    footer: "© 2026 Ilemar Andrade · Personal chef",
+    menu: "Menu",
+    close: "Close",
   },
   uploader: {
     drop_release: "Drop the photo to upload it",
@@ -18,10 +15,6 @@ const en = {
   },
   chef: {
     name: "Personal chef",
-    description:
-      "Take a photo of what you have in the fridge or on the counter. The chef recognizes the ingredients and suggests a recipe to cook them.",
-    mock_note:
-      "Demo with sample data: no AI is called yet. The photo never leaves your device.",
     photo_title: "Your photo",
     recipe_title: "Your recipe",
     drop: "Drag your ingredients photo here",
@@ -54,9 +47,6 @@ const en = {
     error_size_title: "The photo is too large",
     error_size_text: "It must be 10 MB or less. Take a lighter one.",
     retry: "Try another photo",
-    how_1: "You upload a photo. It's sent to the server once and never stored.",
-    how_2: "A vision model lists the ingredients it recognizes; you can fix them.",
-    how_3: "The chef suggests a recipe with that list and can give you another option.",
   },
 };
 

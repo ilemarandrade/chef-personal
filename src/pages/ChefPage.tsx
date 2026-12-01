@@ -3,12 +3,11 @@ import ChipInput, { type Chip } from "@/components/ChipInput";
 import EmptyState from "@/components/EmptyState";
 import ErrorMessage from "@/components/ErrorMessage";
 import ImageUploader from "@/components/ImageUploader";
-import PageHero from "@/components/PageHero";
 import Panel from "@/components/Panel";
 import StepList from "@/components/StepList";
 import { TagList } from "@/components/TechTag";
 import ThinkingIndicator from "@/components/ThinkingIndicator";
-import chefMock, { CHEF_TAGS } from "@/constants/chefMock";
+import chefMock from "@/constants/chefMock";
 import useTranslation from "@/hooks/useTranslation";
 import MainLayout from "@/layout/MainLayout";
 import { useEffect, useState, type ReactNode } from "react";
@@ -193,38 +192,13 @@ export default function ChefPage() {
 
   return (
     <MainLayout>
-      <header className="grid justify-items-start gap-4 pb-8">
-        <PageHero
-          eyebrow={t("app.eyebrow")}
-          title={t("chef.name")}
-          lead={t("chef.description")}
-          size="h1"
-        />
-        <TagList tags={CHEF_TAGS} highlightFirst />
-        <p className="max-w-[60ch] border-3 border-dashed border-line px-3 py-2 text-small font-medium">
-          {t("chef.mock_note")}
-        </p>
-      </header>
-      <div className="grid items-start gap-6 pb-16 lg:grid-cols-2">
-        <div className="grid min-w-0 gap-6">
-          <section aria-labelledby="chef-input">
-            <div id="chef-input">
-              <ZoneLabel n={1}>{t("chef.photo_title")}</ZoneLabel>
-            </div>
-            {input}
-          </section>
-          <Panel variant="note" aria-labelledby="chef-how">
-            <h2 id="chef-how" className="mb-4 font-display text-h4 font-bold">
-              {t("app.how_title")}
-            </h2>
-            <StepList
-              quiet
-              steps={[t("chef.how_1"), t("chef.how_2"), t("chef.how_3")].map(
-                (text) => ({ text }),
-              )}
-            />
-          </Panel>
-        </div>
+      <div className="grid items-start gap-6 lg:grid-cols-2">
+        <section aria-labelledby="chef-input" className="min-w-0">
+          <div id="chef-input">
+            <ZoneLabel n={1}>{t("chef.photo_title")}</ZoneLabel>
+          </div>
+          {input}
+        </section>
         <section aria-labelledby="chef-result" className="min-w-0">
           <div id="chef-result">
             <ZoneLabel n={2}>{t("chef.recipe_title")}</ZoneLabel>

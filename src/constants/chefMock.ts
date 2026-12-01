@@ -16,8 +16,6 @@ interface ChefMock {
   recipes: MockRecipe[];
 }
 
-export const CHEF_TAGS = ["Claude", "Vision", "React"];
-
 const chefMock: Record<"en" | "es", ChefMock> = {
   en: {
     ingredients: [
