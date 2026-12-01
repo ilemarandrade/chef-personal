@@ -4,7 +4,9 @@ Neubrutalismo con un único sistema para todos los proyectos de Ilemar. Este doc
 
 ## Procedencia
 
-- Diseñado en **Claude Design** (claude.ai/design). Enlace al proyecto: _pendiente de añadir_. El Claude Design standalone cierra el 2026-12-14 y pasa a vivir dentro de Claude: si el enlace cambia, actualizarlo aquí.
+- Diseñado en Claude Design; hoy vive como artifacts en Claude:
+  - Design system: https://claude.ai/artifact/GBPM2Q1fFovQQGcNXig6Yg
+  - Canvas de diseño: https://claude.ai/artifact/MZyR89W4BmVVQqmrxdbomd
 - Implementado primero en el repo del portfolio (`ilemarandrade/personal-portfolio`, carpeta `frontend`), que es el origen del código. **Si cambias un token o un componente base, replica el cambio en ambos repos.**
 
 ## Reglas
